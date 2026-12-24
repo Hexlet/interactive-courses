@@ -1,4 +1,4 @@
-<img width="949" height="366" alt="image" src="https://github.com/user-attachments/assets/cff240fe-6597-4160-bb03-8971f54b64d3" /><div align="center">
+<div align="center">
 
 <a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=interactive-courses">
     <picture>
